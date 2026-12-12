@@ -1,0 +1,1 @@
+Portrait generation unavailable during this run. The supplied photo is retained as identity reference only and is not presented as a regenerated portrait. Replace hero.svg/connect.svg portrait areas after approved portrait generation.
